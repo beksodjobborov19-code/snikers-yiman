@@ -1,0 +1,167 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: url("c51329ece79625d0eb3987bd470fc521131df954 (2).jpg") center/cover no-repeat;
+  color: #fff;
+  overflow: hidden;
+}
+
+
+header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center; 
+  padding: 25px 60px;
+  position: absolute;
+  top: 0;
+}
+
+
+.logo {
+  position: absolute;
+  left: 60px;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 40px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  position: relative;
+}
+
+nav ul li a::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background: #fff;
+  transition: 0.3s;
+}
+
+nav ul li a:hover::after {
+  width: 100%;
+}
+
+nav ul li a:hover {
+  color: #ddd;
+}
+
+
+.side-texts {
+  position: absolute;
+  top: 50%;
+  left: 60px;
+  transform: translateY(-50%);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 2.8;
+}
+
+.side-texts span {
+  display: block;
+  position: relative;
+  padding-left: 25px;
+}
+
+.side-texts span::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 15px;
+  height: 2px;
+  background: #fff;
+  transform: translateY(-50%);
+}
+
+
+.content {
+  position: absolute;
+  top: 50%;
+  right: 100px;
+  transform: translateY(-50%);
+  max-width: 460px;
+  text-align: right;
+}
+
+.content h1 {
+  font-size: 48px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.content p {
+  margin-top: 15px;
+  font-size: 15px;
+  color: #ddd;
+}
+
+
+.buttons {
+  margin-top: 30px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 20px;
+}
+
+.buttons a {
+  padding: 12px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.btn-dark {
+  background: #111;
+  color: #fff;
+}
+
+.btn-dark:hover {
+  background: #444;
+}
+
+.btn-outline {
+  border: 2px solid #fff;
+  color: #fff;
+  background: transparent;
+}
+
+.btn-outline:hover {
+  background: #fff;
+  color: #111;
+}
+
+
+.socials {
+  position: absolute;
+  bottom: 40px;
+  right: 60px;
+  display: flex;
+  gap: 25px;
+}
+
+.socials a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 18px;
+}

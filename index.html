@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FFF - Future Fashion Festive</title>
+
+  <!-- Font Awesome ikonalar uchun -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+  <!-- Google font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background: url("./c51329ece79625d0eb3987bd470fc521131df954\ \(2\).jpg") no-repeat center center/cover;
+      color: #fff;
+      height: 100vh;
+      overflow: hidden;
+      position: relative;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 70px;
+      background: transparent;
+    }
+
+    .logo {
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    nav {
+      display: flex;
+      gap: 35px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #111;
+    }
+
+    .icons {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .icons button {
+      background: none;
+      border: none;
+      color: white;
+      font-size: 18px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .icons button:hover {
+      opacity: 0.7;
+      transform: scale(1.1);
+    }
+
+    /* Asosiy kontent */
+    .content {
+      position: absolute;
+      right: 70px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 400px;
+    }
+
+    .content h1 {
+      font-size: 46px;
+      line-height: 1.2;
+      color: #fff;
+    }
+
+    .content p {
+      margin-top: 15px;
+      font-size: 14px;
+      line-height: 1.6;
+      color: #f2f2f2;
+    }
+
+    .buttons {
+      margin-top: 30px;
+      display: flex;
+      gap: 20px;
+    }
+
+    .buttons a {
+      padding: 12px 25px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .btn-dark {
+      background: #111;
+      color: #fff;
+    }
+
+    .btn-outline {
+      border: 2px solid #fff;
+      color: #fff;
+    }
+
+    .btn-outline:hover {
+      background: #fff;
+      color: #111;
+    }
+
+    /* Chap tarafdagi label chiziqlar */
+    .tags {
+      position: absolute;
+      top: 40%;
+      left: 60px;
+      color: #fff;
+      font-size: 13px;
+    }
+
+    .tags div {
+      margin-bottom: 50px;
+      position: relative;
+    }
+
+    .tags div::before {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: -35px;
+      width: 25px;
+      height: 1px;
+      background: #fff;
+    }
+
+    /* Past chapdagi reklama */
+    .promo {
+      position: absolute;
+      bottom: 50px;
+      left: 60px;
+      background: rgba(255,255,255,0.1);
+      backdrop-filter: blur(6px);
+      border-radius: 10px;
+      padding: 20px 30px;
+      color: #fff;
+    }
+
+    .promo h2 {
+      font-size: 20px;
+      font-weight: 600;
+    }
+
+    .promo p {
+      margin-top: 10px;
+      font-size: 14px;
+    }
+
+    .promo span {
+      font-size: 30px;
+      font-weight: 700;
+    }
+
+    /* Past o‘ngdagi social icons */
+    .socials {
+      position: absolute;
+      bottom: 40px;
+      right: 70px;
+      display: flex;
+      gap: 25px;
+      font-size: 16px;
+    }
+
+    .socials a {
+      color: #fff;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .socials a:hover {
+      opacity: 0.7;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="logo">FFF.</div>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Store</a>
+      <a href="#">Support</a>
+    </nav>
+
+    <div class="icons">
+      <button><i class="fa-solid fa-magnifying-glass"></i></button>
+      <button><i class="fa-regular fa-heart"></i></button>
+      <button><i class="fa-solid fa-bag-shopping"></i></button>
+    </div>
+  </header>
+
+  <div class="tags">
+    <div>Artificial Leather</div>
+    <div>Smooth Cotton</div>
+  </div>
+
+  <div class="content">
+    <h1>Future<br>Fashion<br>Festive.</h1>
+    <p>
+      At NeoTrend, we blend cutting-edge technology and avant-garde design to create apparel that feels as innovative as it looks. Our mission is to redefine fashion for the next generation.
+    </p>
+    <div class="buttons">
+      <a href="#" class="btn-dark">Discover</a>
+      <a href="#" class="btn-outline">Learn More →</a>
+    </div>
+  </div>
+
+  <div class="promo">
+    <h2>Our next gen Fashion</h2>
+    <p><span>65% Off</span><br>Grab Now</p>
+  </div>
+
+  <div class="socials">
+    <a href="#">In</a>
+    <a href="#">Tw</a>
+    <a href="#">Li</a>
+    <a href="#">Fb</a>
+  </div>
+</body>
+</html>
